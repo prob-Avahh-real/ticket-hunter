@@ -12,12 +12,12 @@
   },
   "dependencies": {
     "pg": "^8.13.0",
-    "kysely": "^0.27.0",
+    "kysely": "^0.28.17",
     "ioredis": "^5.4.0",
-    "axios": "^1.7.0",
+    "axios": "^1.20.0",
     "cheerio": "1.0.0",
     "node-cron": "^3.0.0",
-    "zod": "^3.23.0",
+    "zod": "^4.6.6",
     "dayjs": "^1.11.0"
   },
   "devDependencies": {
